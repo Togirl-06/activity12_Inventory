@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "247855576787",
+    "project_id": "activity12-inven",
+    "storage_bucket": "activity12-inven.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:247855576787:android:11b258a8b2166bbcc20626",
+        "android_client_info": {
+          "package_name": "com.example.activity_12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8VhS3tuzlLgzhYOUMYjfMCWSCaFZQu8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
